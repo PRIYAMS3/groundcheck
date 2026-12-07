@@ -1,0 +1,20 @@
+[
+  {
+    "question": "What ports does the router support?",
+    "sources": ["The XR-100 router supports 40G ports and dual power supplies."],
+    "answer": "The XR-100 supports 40G ports.",
+    "expected": "supported"
+  },
+  {
+    "question": "When was the router released?",
+    "sources": ["The XR-100 router supports 40G ports."],
+    "answer": "The XR-100 was released in 2019.",
+    "expected": "unsupported"
+  },
+  {
+    "question": "How many power supplies does the router have?",
+    "sources": ["The XR-100 router has two power supplies."],
+    "answer": "The XR-100 has a single power supply.",
+    "expected": "contradicted"
+  }
+]
