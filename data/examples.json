@@ -16,5 +16,47 @@
     "sources": ["The XR-100 router has two power supplies."],
     "answer": "The XR-100 has a single power supply.",
     "expected": "contradicted"
+  },
+  {
+    "question": "How heavy is the laptop?",
+    "sources": ["The Aurora laptop has a 14-inch display and weighs 1.2 kg."],
+    "answer": "The Aurora laptop weighs 1.2 kg.",
+    "expected": "supported"
+  },
+  {
+    "question": "When does the library open?",
+    "sources": ["Riverton Library opens at 9 a.m. on weekdays and closes at 6 p.m."],
+    "answer": "Riverton Library opens at 9 a.m. on weekdays.",
+    "expected": "supported"
+  },
+  {
+    "question": "Where does the Nile flow?",
+    "sources": ["The Nile is a river in Africa that flows north into the Mediterranean Sea."],
+    "answer": "The Nile flows into the Mediterranean Sea.",
+    "expected": "supported"
+  },
+  {
+    "question": "How much memory does the laptop have?",
+    "sources": ["The Aurora laptop has a 14-inch display and weighs 1.2 kg."],
+    "answer": "The Aurora laptop has 16 GB of RAM.",
+    "expected": "unsupported"
+  },
+  {
+    "question": "Does the library have Wi-Fi?",
+    "sources": ["Riverton Library opens at 9 a.m. on weekdays and closes at 6 p.m."],
+    "answer": "Riverton Library offers free Wi-Fi.",
+    "expected": "unsupported"
+  },
+  {
+    "question": "How long is the Nile?",
+    "sources": ["The Nile is a river in Africa that flows north into the Mediterranean Sea."],
+    "answer": "The Nile is the longest river in the world.",
+    "expected": "unsupported"
+  },
+  {
+    "question": "When does the library close?",
+    "sources": ["Riverton Library opens at 9 a.m. on weekdays and closes at 6 p.m."],
+    "answer": "Riverton Library closes at 8 p.m. on weekdays.",
+    "expected": "contradicted"
   }
 ]
