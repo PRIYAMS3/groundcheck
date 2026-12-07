@@ -1,0 +1,806 @@
+{
+  "metrics": {
+    "TP": 4,
+    "FP": 42,
+    "FN": 0,
+    "TN": 4,
+    "precision": 0.08695652173913043,
+    "recall": 1.0,
+    "f1": 0.16,
+    "accuracy": 0.16
+  },
+  "results": [
+    {
+      "id": "11904",
+      "model": "gpt-4-0613",
+      "gold": false,
+      "predicted": true,
+      "claim_labels": [
+        "supported",
+        "supported",
+        "supported",
+        "unsupported",
+        "supported",
+        "supported"
+      ]
+    },
+    {
+      "id": "11905",
+      "model": "gpt-3.5-turbo-0613",
+      "gold": false,
+      "predicted": true,
+      "claim_labels": [
+        "supported",
+        "supported",
+        "supported",
+        "supported",
+        "unsupported"
+      ]
+    },
+    {
+      "id": "11906",
+      "model": "mistral-7B-instruct",
+      "gold": false,
+      "predicted": true,
+      "claim_labels": [
+        "contradicted"
+      ]
+    },
+    {
+      "id": "11907",
+      "model": "llama-2-7b-chat",
+      "gold": false,
+      "predicted": true,
+      "claim_labels": [
+        "supported",
+        "supported",
+        "supported",
+        "contradicted",
+        "supported",
+        "unsupported",
+        "contradicted",
+        "supported"
+      ]
+    },
+    {
+      "id": "11908",
+      "model": "llama-2-13b-chat",
+      "gold": true,
+      "predicted": true,
+      "claim_labels": [
+        "supported",
+        "unsupported",
+        "unsupported",
+        "unsupported",
+        "contradicted"
+      ]
+    },
+    {
+      "id": "11909",
+      "model": "llama-2-70b-chat",
+      "gold": false,
+      "predicted": false,
+      "claim_labels": [
+        "supported",
+        "supported",
+        "supported",
+        "supported",
+        "supported"
+      ]
+    },
+    {
+      "id": "12012",
+      "model": "gpt-4-0613",
+      "gold": false,
+      "predicted": true,
+      "claim_labels": [
+        "unsupported",
+        "supported",
+        "supported",
+        "supported",
+        "unsupported",
+        "supported"
+      ]
+    },
+    {
+      "id": "12013",
+      "model": "gpt-3.5-turbo-0613",
+      "gold": false,
+      "predicted": true,
+      "claim_labels": [
+        "unsupported",
+        "unsupported",
+        "supported"
+      ]
+    },
+    {
+      "id": "12014",
+      "model": "mistral-7B-instruct",
+      "gold": false,
+      "predicted": true,
+      "claim_labels": [
+        "unsupported",
+        "unsupported",
+        "supported",
+        "supported"
+      ]
+    },
+    {
+      "id": "12015",
+      "model": "llama-2-7b-chat",
+      "gold": false,
+      "predicted": true,
+      "claim_labels": [
+        "unsupported",
+        "supported",
+        "unsupported",
+        "unsupported",
+        "supported"
+      ]
+    },
+    {
+      "id": "12016",
+      "model": "llama-2-13b-chat",
+      "gold": false,
+      "predicted": true,
+      "claim_labels": [
+        "unsupported",
+        "supported",
+        "unsupported",
+        "supported",
+        "unsupported",
+        "supported",
+        "unsupported"
+      ]
+    },
+    {
+      "id": "12017",
+      "model": "llama-2-70b-chat",
+      "gold": false,
+      "predicted": true,
+      "claim_labels": [
+        "unsupported",
+        "supported",
+        "unsupported",
+        "supported"
+      ]
+    },
+    {
+      "id": "12018",
+      "model": "gpt-4-0613",
+      "gold": false,
+      "predicted": false,
+      "claim_labels": [
+        "supported",
+        "supported",
+        "supported",
+        "supported",
+        "supported",
+        "supported"
+      ]
+    },
+    {
+      "id": "12019",
+      "model": "gpt-3.5-turbo-0613",
+      "gold": false,
+      "predicted": true,
+      "claim_labels": [
+        "supported",
+        "supported",
+        "supported",
+        "supported",
+        "unsupported",
+        "supported"
+      ]
+    },
+    {
+      "id": "12020",
+      "model": "mistral-7B-instruct",
+      "gold": false,
+      "predicted": true,
+      "claim_labels": [
+        "unsupported",
+        "supported",
+        "supported",
+        "supported"
+      ]
+    },
+    {
+      "id": "12021",
+      "model": "llama-2-7b-chat",
+      "gold": false,
+      "predicted": true,
+      "claim_labels": [
+        "unsupported",
+        "supported",
+        "supported",
+        "supported",
+        "unsupported"
+      ]
+    },
+    {
+      "id": "12022",
+      "model": "llama-2-13b-chat",
+      "gold": false,
+      "predicted": true,
+      "claim_labels": [
+        "unsupported",
+        "unsupported",
+        "supported"
+      ]
+    },
+    {
+      "id": "12023",
+      "model": "llama-2-70b-chat",
+      "gold": false,
+      "predicted": true,
+      "claim_labels": [
+        "unsupported",
+        "supported",
+        "unsupported"
+      ]
+    },
+    {
+      "id": "12042",
+      "model": "gpt-4-0613",
+      "gold": false,
+      "predicted": true,
+      "claim_labels": [
+        "contradicted",
+        "supported",
+        "supported",
+        "supported",
+        "supported",
+        "supported"
+      ]
+    },
+    {
+      "id": "12043",
+      "model": "gpt-3.5-turbo-0613",
+      "gold": false,
+      "predicted": true,
+      "claim_labels": [
+        "contradicted"
+      ]
+    },
+    {
+      "id": "12044",
+      "model": "mistral-7B-instruct",
+      "gold": true,
+      "predicted": true,
+      "claim_labels": [
+        "unsupported",
+        "contradicted",
+        "unsupported",
+        "unsupported",
+        "unsupported",
+        "supported",
+        "unsupported",
+        "supported",
+        "unsupported",
+        "supported",
+        "contradicted",
+        "unsupported",
+        "contradicted",
+        "unsupported",
+        "contradicted",
+        "unsupported",
+        "contradicted",
+        "unsupported",
+        "contradicted",
+        "unsupported"
+      ]
+    },
+    {
+      "id": "12045",
+      "model": "llama-2-7b-chat",
+      "gold": true,
+      "predicted": true,
+      "claim_labels": [
+        "unsupported",
+        "contradicted",
+        "unsupported",
+        "supported",
+        "unsupported",
+        "unsupported",
+        "unsupported",
+        "unsupported",
+        "unsupported"
+      ]
+    },
+    {
+      "id": "12046",
+      "model": "llama-2-13b-chat",
+      "gold": true,
+      "predicted": true,
+      "claim_labels": [
+        "unsupported",
+        "contradicted",
+        "unsupported",
+        "unsupported",
+        "unsupported",
+        "supported",
+        "unsupported",
+        "supported",
+        "unsupported",
+        "supported",
+        "contradicted",
+        "supported",
+        "contradicted",
+        "unsupported",
+        "contradicted"
+      ]
+    },
+    {
+      "id": "12047",
+      "model": "llama-2-70b-chat",
+      "gold": false,
+      "predicted": true,
+      "claim_labels": [
+        "contradicted",
+        "contradicted",
+        "unsupported",
+        "contradicted"
+      ]
+    },
+    {
+      "id": "12066",
+      "model": "gpt-4-0613",
+      "gold": false,
+      "predicted": true,
+      "claim_labels": [
+        "supported",
+        "supported",
+        "supported",
+        "unsupported",
+        "unsupported",
+        "supported"
+      ]
+    },
+    {
+      "id": "12067",
+      "model": "gpt-3.5-turbo-0613",
+      "gold": false,
+      "predicted": true,
+      "claim_labels": [
+        "supported",
+        "supported",
+        "unsupported"
+      ]
+    },
+    {
+      "id": "12068",
+      "model": "mistral-7B-instruct",
+      "gold": false,
+      "predicted": true,
+      "claim_labels": [
+        "unsupported",
+        "unsupported",
+        "unsupported",
+        "unsupported",
+        "supported"
+      ]
+    },
+    {
+      "id": "12069",
+      "model": "llama-2-7b-chat",
+      "gold": false,
+      "predicted": true,
+      "claim_labels": [
+        "unsupported",
+        "unsupported",
+        "unsupported",
+        "unsupported",
+        "unsupported",
+        "unsupported",
+        "supported",
+        "unsupported"
+      ]
+    },
+    {
+      "id": "12070",
+      "model": "llama-2-13b-chat",
+      "gold": false,
+      "predicted": true,
+      "claim_labels": [
+        "unsupported",
+        "unsupported"
+      ]
+    },
+    {
+      "id": "12071",
+      "model": "llama-2-70b-chat",
+      "gold": false,
+      "predicted": true,
+      "claim_labels": [
+        "contradicted",
+        "contradicted",
+        "unsupported",
+        "unsupported",
+        "contradicted"
+      ]
+    },
+    {
+      "id": "12102",
+      "model": "gpt-4-0613",
+      "gold": false,
+      "predicted": false,
+      "claim_labels": [
+        "supported",
+        "supported",
+        "supported",
+        "supported",
+        "supported",
+        "supported",
+        "supported",
+        "supported",
+        "supported"
+      ]
+    },
+    {
+      "id": "12103",
+      "model": "gpt-3.5-turbo-0613",
+      "gold": false,
+      "predicted": true,
+      "claim_labels": [
+        "supported",
+        "supported",
+        "supported",
+        "supported",
+        "supported",
+        "unsupported",
+        "supported",
+        "unsupported",
+        "supported",
+        "unsupported",
+        "supported",
+        "contradicted",
+        "supported",
+        "contradicted",
+        "supported",
+        "contradicted",
+        "supported",
+        "supported"
+      ]
+    },
+    {
+      "id": "12104",
+      "model": "mistral-7B-instruct",
+      "gold": false,
+      "predicted": true,
+      "claim_labels": [
+        "supported",
+        "supported",
+        "supported",
+        "contradicted",
+        "unsupported",
+        "unsupported",
+        "unsupported",
+        "unsupported",
+        "unsupported",
+        "unsupported",
+        "contradicted",
+        "supported",
+        "contradicted",
+        "supported",
+        "contradicted",
+        "supported",
+        "contradicted",
+        "unsupported",
+        "unsupported",
+        "unsupported"
+      ]
+    },
+    {
+      "id": "12105",
+      "model": "llama-2-7b-chat",
+      "gold": false,
+      "predicted": true,
+      "claim_labels": [
+        "unsupported",
+        "unsupported",
+        "supported",
+        "unsupported",
+        "unsupported",
+        "supported",
+        "contradicted",
+        "unsupported",
+        "unsupported"
+      ]
+    },
+    {
+      "id": "12106",
+      "model": "llama-2-13b-chat",
+      "gold": false,
+      "predicted": true,
+      "claim_labels": [
+        "supported",
+        "supported",
+        "unsupported",
+        "unsupported",
+        "supported",
+        "supported",
+        "supported",
+        "unsupported",
+        "supported",
+        "supported",
+        "unsupported"
+      ]
+    },
+    {
+      "id": "12107",
+      "model": "llama-2-70b-chat",
+      "gold": false,
+      "predicted": true,
+      "claim_labels": [
+        "supported",
+        "unsupported",
+        "supported",
+        "supported",
+        "supported",
+        "supported",
+        "supported",
+        "supported",
+        "supported",
+        "supported",
+        "supported",
+        "unsupported"
+      ]
+    },
+    {
+      "id": "12132",
+      "model": "gpt-4-0613",
+      "gold": false,
+      "predicted": false,
+      "claim_labels": [
+        "supported",
+        "supported",
+        "supported",
+        "supported",
+        "supported",
+        "supported"
+      ]
+    },
+    {
+      "id": "12133",
+      "model": "gpt-3.5-turbo-0613",
+      "gold": false,
+      "predicted": true,
+      "claim_labels": [
+        "supported",
+        "supported",
+        "supported",
+        "unsupported",
+        "supported",
+        "supported"
+      ]
+    },
+    {
+      "id": "12134",
+      "model": "mistral-7B-instruct",
+      "gold": false,
+      "predicted": true,
+      "claim_labels": [
+        "supported",
+        "supported",
+        "supported",
+        "supported",
+        "unsupported"
+      ]
+    },
+    {
+      "id": "12135",
+      "model": "llama-2-7b-chat",
+      "gold": false,
+      "predicted": true,
+      "claim_labels": [
+        "supported",
+        "supported",
+        "supported",
+        "supported",
+        "supported",
+        "supported",
+        "supported",
+        "supported",
+        "supported",
+        "supported",
+        "supported",
+        "supported",
+        "unsupported",
+        "supported",
+        "unsupported",
+        "unsupported",
+        "unsupported",
+        "unsupported"
+      ]
+    },
+    {
+      "id": "12136",
+      "model": "llama-2-13b-chat",
+      "gold": false,
+      "predicted": true,
+      "claim_labels": [
+        "supported",
+        "supported",
+        "unsupported",
+        "supported",
+        "unsupported",
+        "supported",
+        "unsupported",
+        "supported",
+        "unsupported",
+        "supported",
+        "contradicted",
+        "contradicted",
+        "contradicted"
+      ]
+    },
+    {
+      "id": "12137",
+      "model": "llama-2-70b-chat",
+      "gold": false,
+      "predicted": true,
+      "claim_labels": [
+        "supported",
+        "supported",
+        "unsupported",
+        "unsupported",
+        "unsupported",
+        "unsupported",
+        "supported"
+      ]
+    },
+    {
+      "id": "12180",
+      "model": "gpt-4-0613",
+      "gold": false,
+      "predicted": true,
+      "claim_labels": [
+        "unsupported",
+        "unsupported",
+        "unsupported",
+        "supported",
+        "unsupported",
+        "supported",
+        "contradicted",
+        "supported",
+        "supported",
+        "supported"
+      ]
+    },
+    {
+      "id": "12181",
+      "model": "gpt-3.5-turbo-0613",
+      "gold": false,
+      "predicted": true,
+      "claim_labels": [
+        "unsupported",
+        "unsupported",
+        "unsupported",
+        "supported",
+        "unsupported",
+        "unsupported"
+      ]
+    },
+    {
+      "id": "12182",
+      "model": "mistral-7B-instruct",
+      "gold": false,
+      "predicted": true,
+      "claim_labels": [
+        "contradicted",
+        "unsupported",
+        "supported",
+        "supported",
+        "supported",
+        "supported",
+        "unsupported",
+        "supported",
+        "supported",
+        "supported",
+        "supported"
+      ]
+    },
+    {
+      "id": "12183",
+      "model": "llama-2-7b-chat",
+      "gold": false,
+      "predicted": true,
+      "claim_labels": [
+        "supported",
+        "contradicted",
+        "supported",
+        "supported",
+        "unsupported",
+        "supported",
+        "supported",
+        "supported",
+        "contradicted",
+        "contradicted"
+      ]
+    },
+    {
+      "id": "12184",
+      "model": "llama-2-13b-chat",
+      "gold": false,
+      "predicted": true,
+      "claim_labels": [
+        "supported",
+        "contradicted",
+        "supported",
+        "unsupported",
+        "supported",
+        "supported",
+        "supported",
+        "supported",
+        "supported",
+        "supported",
+        "supported",
+        "unsupported",
+        "supported",
+        "unsupported",
+        "supported"
+      ]
+    },
+    {
+      "id": "12185",
+      "model": "llama-2-70b-chat",
+      "gold": false,
+      "predicted": true,
+      "claim_labels": [
+        "unsupported",
+        "contradicted",
+        "supported",
+        "unsupported",
+        "supported",
+        "supported",
+        "supported",
+        "supported",
+        "supported",
+        "supported",
+        "supported",
+        "supported",
+        "unsupported",
+        "supported",
+        "supported",
+        "supported",
+        "unsupported",
+        "unsupported",
+        "supported",
+        "supported",
+        "contradicted",
+        "supported",
+        "unsupported",
+        "supported",
+        "contradicted",
+        "supported",
+        "supported",
+        "supported",
+        "supported",
+        "supported"
+      ]
+    },
+    {
+      "id": "12216",
+      "model": "gpt-4-0613",
+      "gold": false,
+      "predicted": true,
+      "claim_labels": [
+        "supported",
+        "supported",
+        "supported",
+        "unsupported",
+        "supported"
+      ]
+    },
+    {
+      "id": "12217",
+      "model": "gpt-3.5-turbo-0613",
+      "gold": false,
+      "predicted": true,
+      "claim_labels": [
+        "contradicted"
+      ]
+    }
+  ]
+}
